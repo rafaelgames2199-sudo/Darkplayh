@@ -1,0 +1,153 @@
+
+body{
+  min-height:500vh;
+  
+  position: absolute
+}
+.pixel{
+  width:1500px;
+  height:9000px;
+  margin: -5px;
+ border:90px solid blue;
+}
+.pixel2{
+  width:1800px;
+  height: 190px;
+  margin-top: 720px;
+  background-color: black;
+}
+
+.logo{
+  margin-top: 100px;
+  margin-left: 90px;
+  position: absolute;
+}
+.jogo{
+    margin-top: 650px;
+  margin-left: 90px;
+  position: absolute;
+}
+.jogo1{
+    margin-top: 650px;
+  margin-left: 300px;
+  position: absolute;
+}
+.jogo2{
+    margin-top: 650px;
+  margin-left: 500px;
+  position: absolute;
+}
+.jogo3{
+    margin-top: 650px;
+  margin-left: 700px;
+  position: absolute;
+}
+.jogo4{
+    margin-top: 650px;
+  margin-left: 900px;
+  position: absolute;
+}
+.jogo5{
+    margin-top: 650px;
+  margin-left: 1100px;
+  position: absolute;
+}
+.jogo6{
+    margin-top: 650px;
+  margin-left: 1300px;
+  position: absolute;
+}
+.jogo7{
+    margin-top: 650px;
+  margin-left: 1700px;
+  position: absolute;
+}
+.jogo8{
+    margin-top: 650px;
+  margin-left: 1490px;
+  position: absolute;
+}
+.rede{
+  margin-left: 750px;
+  font-size: 80px;
+  color: white;
+  margin-top: 830px;
+  position: absolute;
+}
+
+.rede2{
+  margin-left: 250px;
+  color: white;
+  height: 400px;
+  margin-top: 1000px;
+  position: absolute;
+}
+.rede3{
+  margin-left: 950px;
+  height: 420px;
+  color: white;
+  margin-top: 1000px;
+  position: absolute;
+}
+.jogos{
+  margin-left: 410px;
+  margin-top:800px;
+  font-size: 80px;
+  color: white;
+  position: absolute;
+}
+.pixel-azul{
+   width:1800px;
+  height: 190px;
+  margin-top:800px;
+  background-color: black;
+  position: absolute;
+}
+
+.mais{
+  margin-left: 640px;
+  font-size: 90px;
+  margin-top: 850px;
+  color: white ;
+  position: absolute;
+}
+.jogo10{
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo10{
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo11{
+  margin-left: 300px;
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo12{
+  margin-left: 600px;
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo13{
+  margin-left: 900px;
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo14{
+  margin-left: 1200px;
+  margin-top: 1200px;
+  position: absolute;
+}
+.jogo15{
+  margin-left: 1500px;
+  margin-top: 1200px;
+  position: absolute;
+}
+.pixel-preto1{
+  width:1800px;
+  height: 190px;
+  margin-top: 1500px;
+  background-color: black;
+  position: absolute;
+}
